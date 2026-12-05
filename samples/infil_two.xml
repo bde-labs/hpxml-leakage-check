@@ -1,0 +1,58 @@
+<HPXML xmlns="http://hpxmlonline.com/2025/12" schemaVersion="5.0">
+<Building>
+<BuildingID id="house-a"/>
+<BuildingDetails>
+<BuildingSummary>
+<BuildingConstruction>
+<ResidentialFacilityType>single-family detached</ResidentialFacilityType>
+<YearBuilt>1995</YearBuilt>
+</BuildingConstruction>
+</BuildingSummary>
+<Enclosure>
+<AirInfiltration>
+<AirInfiltrationMeasurement>
+<HousePressure>50</HousePressure>
+<BuildingAirLeakage>
+<UnitofMeasure>ACH</UnitofMeasure>
+<AirLeakage>5</AirLeakage>
+</BuildingAirLeakage>
+</AirInfiltrationMeasurement>
+<AirInfiltrationMeasurement>
+<HousePressure>50</HousePressure>
+<BuildingAirLeakage>
+<UnitofMeasure>ACH</UnitofMeasure>
+<AirLeakage>6</AirLeakage>
+</BuildingAirLeakage>
+</AirInfiltrationMeasurement>
+</AirInfiltration>
+</Enclosure>
+<Systems>
+<HVAC>
+<HVACDistribution>
+<DistributionSystemType>
+<AirDistribution>
+<AirDistributionType>regular velocity</AirDistributionType>
+<DuctLeakageMeasurement>
+<DuctType>supply</DuctType>
+<DuctLeakage>
+<Units>CFM25</Units>
+<Value>60</Value>
+<TotalOrToOutside>to outside</TotalOrToOutside>
+</DuctLeakage>
+</DuctLeakageMeasurement>
+<DuctLeakageMeasurement>
+<DuctType>return</DuctType>
+<DuctLeakage>
+<Units>CFM25</Units>
+<Value>40</Value>
+<TotalOrToOutside>to outside</TotalOrToOutside>
+</DuctLeakage>
+</DuctLeakageMeasurement>
+</AirDistribution>
+</DistributionSystemType>
+</HVACDistribution>
+</HVAC>
+</Systems>
+</BuildingDetails>
+</Building>
+</HPXML>
