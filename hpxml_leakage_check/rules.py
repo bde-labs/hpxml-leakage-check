@@ -1,0 +1,17 @@
+MAX_BYTES = 1000000
+NAMESPACE = "http://hpxmlonline.com/2025/12"
+USAGE = "error: expected one argument: HPXML_FILE or -"
+CHECK_IDS = ("infil-one-value", "ach-pressure", "unit-test-type", "duct-leak-pair")
+LEAKINESS = ("very tight", "tight", "average", "leaky", "very leaky")
+LEAK_UNITS = ("CFM", "CFMnatural", "ACH", "ACHnatural")
+NEEDS_PRESSURE = ("CFM", "ACH")
+ATTACHED_TYPES = ("single-family attached", "apartment unit")
+UNIT_TEST_TYPES = ("unit total", "unit exterior only")
+FULL_DUCT_TYPES = ("regular velocity", "gravity")
+SINGLE_DUCT_TYPES = ("fan coil",)
+DUCT_SIDES = ("supply", "return")
+DUCT_UNITS = ("CFM25", "CFM50", "Percent")
+DUCT_UNITS_REFUSED = "CFM per Std 152"
+TO_OUTSIDE = "to outside"
+TOTAL = "total"
+COMMIT = "c1b86919fa32f067f50d2acdc8fd57a86ce23d36"
